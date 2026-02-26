@@ -1,0 +1,108 @@
+.amber {
+  background-color: #f59e0b;
+}
+
+.blue {
+  background-color: #0b69ff;
+}
+
+.orange {
+  background-color: #f97316;
+}
+
+.emerald {
+  background-color: #10b981;
+}
+
+.teal {
+  background-color: #14b8a6;
+}
+
+.red {
+  background-color: #b91c1c;
+}
+
+.light-blue {
+  background-color: #0ea5e9;
+}
+
+/* Write your CSS here */
+.comment-item {
+  border-bottom: 1px solid #cbd2d9;
+  padding: 10px 0;
+}
+
+.comment-header {
+  display: flex;
+  gap: 15px;
+}
+
+.initial-container {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  font-weight: bold;
+  margin-top: 15px;
+}
+
+.initial {
+  margin-top: 10px;
+  margin: 0;
+}
+
+.name-time-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.name {
+  font-weight: 600;
+  color: #334155;
+}
+
+.time {
+  color: #94a3b8;
+  font-size: 14px;
+}
+
+.comment-text {
+  color: #475569;
+  margin-top: 5px;
+}
+
+.buttons-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 10px;
+}
+
+.like-button {
+  background: transparent;
+  border: none;
+  color: #64748b;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  cursor: pointer;
+}
+
+.liked-text {
+  color: #0b69ff;
+}
+
+.delete-button {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.like-image,
+.delete-image {
+  width: 18px;
+}
